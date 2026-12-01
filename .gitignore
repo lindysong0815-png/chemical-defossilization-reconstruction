@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+**/data/raw/
+**/data/processed/
+**/literature/
+*.xlsx
+*.zip
+*.json
